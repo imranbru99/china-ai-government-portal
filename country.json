@@ -1,0 +1,1956 @@
+{
+  "name": "China",
+  "slug": "china",
+  "iso2": "CN",
+  "accent": "#DE2910",
+  "capital": "Beijing",
+  "officialName": "People's Republic of China",
+  "tagline": "Beijing files of the State Council under Premier Li Qiang, from the resident identity card to the National Health Commission",
+  "population": "~1.41 billion (2025 estimate)",
+  "departmentsOnline": 26,
+  "languages": [
+    "Standard Chinese"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Health is the National Health Commission, not a ministry of health",
+    "State security, veterans affairs, and emergency management are separate departments",
+    "Provincial-level units, including Hong Kong and Macau, are the map"
+  ],
+  "priorityServices": [
+    "national-health-commission",
+    "ministry-of-education",
+    "ministry-of-foreign-affairs",
+    "ministry-of-national-defense",
+    "ministry-of-science-and-technology",
+    "ministry-of-industry-and-information-technology"
+  ],
+  "nationalFocus": "Li Qiang's State Council in Beijing: the resident identity card, the hukou, and the National Health Commission.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Prefecture",
+      "County"
+    ],
+    "regions": [
+      {
+        "name": "Beijing",
+        "districts": [
+          {
+            "name": "Dongcheng",
+            "areas": [
+              "Dongcheng",
+              "Haidian"
+            ]
+          },
+          {
+            "name": "Haidian",
+            "areas": [
+              "Haidian",
+              "Dongcheng"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tianjin",
+        "districts": [
+          {
+            "name": "Heping",
+            "areas": [
+              "Heping",
+              "Nankai"
+            ]
+          },
+          {
+            "name": "Nankai",
+            "areas": [
+              "Nankai",
+              "Heping"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hebei",
+        "districts": [
+          {
+            "name": "Shijiazhuang",
+            "areas": [
+              "Shijiazhuang",
+              "Tangshan"
+            ]
+          },
+          {
+            "name": "Tangshan",
+            "areas": [
+              "Tangshan",
+              "Shijiazhuang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shanxi",
+        "districts": [
+          {
+            "name": "Taiyuan",
+            "areas": [
+              "Taiyuan",
+              "Datong"
+            ]
+          },
+          {
+            "name": "Datong",
+            "areas": [
+              "Datong",
+              "Taiyuan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inner Mongolia",
+        "districts": [
+          {
+            "name": "Hohhot",
+            "areas": [
+              "Hohhot",
+              "Baotou"
+            ]
+          },
+          {
+            "name": "Baotou",
+            "areas": [
+              "Baotou",
+              "Hohhot"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Liaoning",
+        "districts": [
+          {
+            "name": "Shenyang",
+            "areas": [
+              "Shenyang",
+              "Dalian"
+            ]
+          },
+          {
+            "name": "Dalian",
+            "areas": [
+              "Dalian",
+              "Shenyang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jilin",
+        "districts": [
+          {
+            "name": "Changchun",
+            "areas": [
+              "Changchun",
+              "Jilin City"
+            ]
+          },
+          {
+            "name": "Jilin City",
+            "areas": [
+              "Jilin City",
+              "Changchun"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heilongjiang",
+        "districts": [
+          {
+            "name": "Harbin",
+            "areas": [
+              "Harbin",
+              "Qiqihar"
+            ]
+          },
+          {
+            "name": "Qiqihar",
+            "areas": [
+              "Qiqihar",
+              "Harbin"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shanghai",
+        "districts": [
+          {
+            "name": "Huangpu",
+            "areas": [
+              "Huangpu",
+              "Pudong"
+            ]
+          },
+          {
+            "name": "Pudong",
+            "areas": [
+              "Pudong",
+              "Huangpu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jiangsu",
+        "districts": [
+          {
+            "name": "Nanjing",
+            "areas": [
+              "Nanjing",
+              "Suzhou"
+            ]
+          },
+          {
+            "name": "Suzhou",
+            "areas": [
+              "Suzhou",
+              "Nanjing"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zhejiang",
+        "districts": [
+          {
+            "name": "Hangzhou",
+            "areas": [
+              "Hangzhou",
+              "Ningbo"
+            ]
+          },
+          {
+            "name": "Ningbo",
+            "areas": [
+              "Ningbo",
+              "Hangzhou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Anhui",
+        "districts": [
+          {
+            "name": "Hefei",
+            "areas": [
+              "Hefei",
+              "Wuhu"
+            ]
+          },
+          {
+            "name": "Wuhu",
+            "areas": [
+              "Wuhu",
+              "Hefei"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fujian",
+        "districts": [
+          {
+            "name": "Fuzhou",
+            "areas": [
+              "Fuzhou",
+              "Xiamen"
+            ]
+          },
+          {
+            "name": "Xiamen",
+            "areas": [
+              "Xiamen",
+              "Fuzhou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jiangxi",
+        "districts": [
+          {
+            "name": "Nanchang",
+            "areas": [
+              "Nanchang",
+              "Ganzhou"
+            ]
+          },
+          {
+            "name": "Ganzhou",
+            "areas": [
+              "Ganzhou",
+              "Nanchang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shandong",
+        "districts": [
+          {
+            "name": "Jinan",
+            "areas": [
+              "Jinan",
+              "Qingdao"
+            ]
+          },
+          {
+            "name": "Qingdao",
+            "areas": [
+              "Qingdao",
+              "Jinan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Henan",
+        "districts": [
+          {
+            "name": "Zhengzhou",
+            "areas": [
+              "Zhengzhou",
+              "Luoyang"
+            ]
+          },
+          {
+            "name": "Luoyang",
+            "areas": [
+              "Luoyang",
+              "Zhengzhou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hubei",
+        "districts": [
+          {
+            "name": "Wuhan",
+            "areas": [
+              "Wuhan",
+              "Yichang"
+            ]
+          },
+          {
+            "name": "Yichang",
+            "areas": [
+              "Yichang",
+              "Wuhan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hunan",
+        "districts": [
+          {
+            "name": "Changsha",
+            "areas": [
+              "Changsha",
+              "Yueyang"
+            ]
+          },
+          {
+            "name": "Yueyang",
+            "areas": [
+              "Yueyang",
+              "Changsha"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guangdong",
+        "districts": [
+          {
+            "name": "Guangzhou",
+            "areas": [
+              "Guangzhou",
+              "Shenzhen"
+            ]
+          },
+          {
+            "name": "Shenzhen",
+            "areas": [
+              "Shenzhen",
+              "Guangzhou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guangxi",
+        "districts": [
+          {
+            "name": "Nanning",
+            "areas": [
+              "Nanning",
+              "Guilin"
+            ]
+          },
+          {
+            "name": "Guilin",
+            "areas": [
+              "Guilin",
+              "Nanning"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hainan",
+        "districts": [
+          {
+            "name": "Haikou",
+            "areas": [
+              "Haikou",
+              "Sanya"
+            ]
+          },
+          {
+            "name": "Sanya",
+            "areas": [
+              "Sanya",
+              "Haikou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chongqing",
+        "districts": [
+          {
+            "name": "Yuzhong",
+            "areas": [
+              "Yuzhong",
+              "Jiangbei"
+            ]
+          },
+          {
+            "name": "Jiangbei",
+            "areas": [
+              "Jiangbei",
+              "Yuzhong"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sichuan",
+        "districts": [
+          {
+            "name": "Chengdu",
+            "areas": [
+              "Chengdu",
+              "Mianyang"
+            ]
+          },
+          {
+            "name": "Mianyang",
+            "areas": [
+              "Mianyang",
+              "Chengdu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guizhou",
+        "districts": [
+          {
+            "name": "Guiyang",
+            "areas": [
+              "Guiyang",
+              "Zunyi"
+            ]
+          },
+          {
+            "name": "Zunyi",
+            "areas": [
+              "Zunyi",
+              "Guiyang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Yunnan",
+        "districts": [
+          {
+            "name": "Kunming",
+            "areas": [
+              "Kunming",
+              "Dali"
+            ]
+          },
+          {
+            "name": "Dali",
+            "areas": [
+              "Dali",
+              "Kunming"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tibet",
+        "districts": [
+          {
+            "name": "Lhasa",
+            "areas": [
+              "Lhasa",
+              "Shigatse"
+            ]
+          },
+          {
+            "name": "Shigatse",
+            "areas": [
+              "Shigatse",
+              "Lhasa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shaanxi",
+        "districts": [
+          {
+            "name": "Xi'an",
+            "areas": [
+              "Xi'an",
+              "Yan'an"
+            ]
+          },
+          {
+            "name": "Yan'an",
+            "areas": [
+              "Yan'an",
+              "Xi'an"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gansu",
+        "districts": [
+          {
+            "name": "Lanzhou",
+            "areas": [
+              "Lanzhou",
+              "Tianshui"
+            ]
+          },
+          {
+            "name": "Tianshui",
+            "areas": [
+              "Tianshui",
+              "Lanzhou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Qinghai",
+        "districts": [
+          {
+            "name": "Xining",
+            "areas": [
+              "Xining",
+              "Haidong"
+            ]
+          },
+          {
+            "name": "Haidong",
+            "areas": [
+              "Haidong",
+              "Xining"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ningxia",
+        "districts": [
+          {
+            "name": "Yinchuan",
+            "areas": [
+              "Yinchuan",
+              "Shizuishan"
+            ]
+          },
+          {
+            "name": "Shizuishan",
+            "areas": [
+              "Shizuishan",
+              "Yinchuan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Xinjiang",
+        "districts": [
+          {
+            "name": "Ürümqi",
+            "areas": [
+              "Ürümqi",
+              "Kashgar"
+            ]
+          },
+          {
+            "name": "Kashgar",
+            "areas": [
+              "Kashgar",
+              "Ürümqi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hong Kong",
+        "districts": [
+          {
+            "name": "Central and Western",
+            "areas": [
+              "Central and Western",
+              "Kowloon City"
+            ]
+          },
+          {
+            "name": "Kowloon City",
+            "areas": [
+              "Kowloon City",
+              "Central and Western"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Macau",
+        "districts": [
+          {
+            "name": "Macau Peninsula",
+            "areas": [
+              "Macau Peninsula",
+              "Taipa"
+            ]
+          },
+          {
+            "name": "Taipa",
+            "areas": [
+              "Taipa",
+              "Macau Peninsula"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "One-party socialist republic. The Communist Party leads the state. The president is head of state, the premier leads the State Council, and both offices are held under the Party's general secretary. Provincial governments answer upward to the State Council.",
+  "executive": "Verified 2 December 2026: Xi Jinping is general secretary of the Communist Party, president, and chairman of the Central Military Commission. Li Qiang is premier of the State Council. The constituent departments are those of the 2023 State Council reform, including the National Health Commission rather than a ministry of health.",
+  "repoDescription": "China portal for Premier Li Qiang's State Council in Beijing: the resident identity card, the hukou, and the National Health Commission. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/State_Council_of_the_People%27s_Republic_of_China",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "national-health-commission",
+      "name": "National Health Commission",
+      "description": "National Health Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "HeartPulse",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Resident health-code query",
+          "description": "Resident health-code query is filed with National Health Commission. National Health Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Hospital referral slip",
+          "description": "Hospital referral slip is filed with National Health Commission. National Health Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Vaccination record",
+          "description": "Vaccination record is filed with National Health Commission. National Health Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Resident health-code query file, so National Health Commission sends the applicant back.",
+        "Hospital referral slip slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination record was issued without the stamp National Health Commission requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. National Health Commission will not open a Resident health-code query file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral slip with the resident identity card until National Health Commission marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Resident health-code query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Resident health-code query",
+              "body": "National Health Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Resident health-code query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Resident health-code query receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "Ministry of Education is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "GraduationCap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Gaokao registration",
+          "description": "Gaokao registration is filed with Ministry of Education. Ministry of Education is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Education. Ministry of Education is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Education. Ministry of Education is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Gaokao registration file, so Ministry of Education sends the applicant back.",
+        "School enrolment slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Education will not open a Gaokao registration file from a phone photo alone.",
+        "Keep the stamped receipt for School enrolment with the resident identity card until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Gaokao registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Gaokao registration",
+              "body": "Ministry of Education is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Gaokao registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Gaokao registration receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Ministry of Foreign Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Ministry of Foreign Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Ministry of Foreign Affairs. Ministry of Foreign Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of Foreign Affairs. Ministry of Foreign Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Consular registration file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Passport application slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Document legalisation was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Foreign Affairs will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Passport application with the resident identity card until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Ministry of Foreign Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-defense",
+      "name": "Ministry of National Defense",
+      "description": "Ministry of National Defense is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Military service certificate",
+          "description": "Military service certificate is filed with Ministry of National Defense. Ministry of National Defense is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of National Defense. Ministry of National Defense is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Veterans pointer",
+          "description": "Veterans pointer is filed with Ministry of National Defense. Ministry of National Defense is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Military service certificate file, so Ministry of National Defense sends the applicant back.",
+        "Defence clearance slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veterans pointer was issued without the stamp Ministry of National Defense requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of National Defense will not open a Military service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the resident identity card until Ministry of National Defense marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service certificate",
+              "body": "Ministry of National Defense is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Military service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service certificate receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-science-and-technology",
+      "name": "Ministry of Science and Technology",
+      "description": "Ministry of Science and Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Research project file",
+          "description": "Research project file is filed with Ministry of Science and Technology. Ministry of Science and Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Talent programme query",
+          "description": "Talent programme query is filed with Ministry of Science and Technology. Ministry of Science and Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Laboratory permit",
+          "description": "Laboratory permit is filed with Ministry of Science and Technology. Ministry of Science and Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Research project file file, so Ministry of Science and Technology sends the applicant back.",
+        "Talent programme query slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Laboratory permit was issued without the stamp Ministry of Science and Technology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Science and Technology will not open a Research project file file from a phone photo alone.",
+        "Keep the stamped receipt for Talent programme query with the resident identity card until Ministry of Science and Technology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Research project file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Research project file",
+              "body": "Ministry of Science and Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Research project file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Research project file receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry-and-information-technology",
+      "name": "Ministry of Industry and Information Technology",
+      "description": "Ministry of Industry and Information Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Factory",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Telecom licence",
+          "description": "Telecom licence is filed with Ministry of Industry and Information Technology. Ministry of Industry and Information Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Industrial permit",
+          "description": "Industrial permit is filed with Ministry of Industry and Information Technology. Ministry of Industry and Information Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "MIIT complaint",
+          "description": "MIIT complaint is filed with Ministry of Industry and Information Technology. Ministry of Industry and Information Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Telecom licence file, so Ministry of Industry and Information Technology sends the applicant back.",
+        "Industrial permit slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for MIIT complaint was issued without the stamp Ministry of Industry and Information Technology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Industry and Information Technology will not open a Telecom licence file from a phone photo alone.",
+        "Keep the stamped receipt for Industrial permit with the resident identity card until Ministry of Industry and Information Technology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Telecom licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Telecom licence",
+              "body": "Ministry of Industry and Information Technology is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Telecom licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Telecom licence receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-security",
+      "name": "Ministry of Public Security",
+      "description": "Ministry of Public Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Resident identity card",
+          "description": "Resident identity card is filed with Ministry of Public Security. Ministry of Public Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Hukou registration",
+          "description": "Hukou registration is filed with Ministry of Public Security. Ministry of Public Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Police clearance is filed with Ministry of Public Security. Ministry of Public Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Resident identity card file, so Ministry of Public Security sends the applicant back.",
+        "Hukou registration slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Police clearance was issued without the stamp Ministry of Public Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Public Security will not open a Resident identity card file from a phone photo alone.",
+        "Keep the stamped receipt for Hukou registration with the resident identity card until Ministry of Public Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Resident identity card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Resident identity card",
+              "body": "Ministry of Public Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Resident identity card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Resident identity card receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-state-security",
+      "name": "Ministry of State Security",
+      "description": "Ministry of State Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Security clearance",
+          "description": "Security clearance is filed with Ministry of State Security. Ministry of State Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "State-security enquiry",
+          "description": "State-security enquiry is filed with Ministry of State Security. Ministry of State Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Exit-entry security note",
+          "description": "Exit-entry security note is filed with Ministry of State Security. Ministry of State Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Security clearance file, so Ministry of State Security sends the applicant back.",
+        "State-security enquiry slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Exit-entry security note was issued without the stamp Ministry of State Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of State Security will not open a Security clearance file from a phone photo alone.",
+        "Keep the stamped receipt for State-security enquiry with the resident identity card until Ministry of State Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Security clearance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Security clearance",
+              "body": "Ministry of State Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Security clearance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Security clearance receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Ministry of Justice is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Notarial certificate",
+          "description": "Notarial certificate is filed with Ministry of Justice. Ministry of Justice is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Legal-aid application",
+          "description": "Legal-aid application is filed with Ministry of Justice. Ministry of Justice is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Lawyer licence query",
+          "description": "Lawyer licence query is filed with Ministry of Justice. Ministry of Justice is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Notarial certificate file, so Ministry of Justice sends the applicant back.",
+        "Legal-aid application slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Lawyer licence query was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Justice will not open a Notarial certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Legal-aid application with the resident identity card until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Notarial certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Notarial certificate",
+              "body": "Ministry of Justice is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Notarial certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Notarial certificate receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Ministry of Finance is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Banknote",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is filed with Ministry of Finance. Ministry of Finance is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Budget extract",
+          "description": "Budget extract is filed with Ministry of Finance. Ministry of Finance is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Finance certificate",
+          "description": "Finance certificate is filed with Ministry of Finance. Ministry of Finance is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Treasury payment file, so Ministry of Finance sends the applicant back.",
+        "Budget extract slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Finance certificate was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Finance will not open a Treasury payment file from a phone photo alone.",
+        "Keep the stamped receipt for Budget extract with the resident identity card until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Treasury payment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Treasury payment",
+              "body": "Ministry of Finance is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Treasury payment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Treasury payment receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "state-taxation-administration",
+      "name": "State Taxation Administration",
+      "description": "State Taxation Administration is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Receipt",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Individual income tax return",
+          "description": "Individual income tax return is filed with State Taxation Administration. State Taxation Administration is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Invoice verification",
+          "description": "Invoice verification is filed with State Taxation Administration. State Taxation Administration is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "Tax clearance is filed with State Taxation Administration. State Taxation Administration is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Individual income tax return file, so State Taxation Administration sends the applicant back.",
+        "Invoice verification slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tax clearance was issued without the stamp State Taxation Administration requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. State Taxation Administration will not open a Individual income tax return file from a phone photo alone.",
+        "Keep the stamped receipt for Invoice verification with the resident identity card until State Taxation Administration marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Individual income tax return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Individual income tax return",
+              "body": "State Taxation Administration is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Individual income tax return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Individual income tax return receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-human-resources-and-social-security",
+      "name": "Ministry of Human Resources and Social Security",
+      "description": "Ministry of Human Resources and Social Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Social insurance record",
+          "description": "Social insurance record is filed with Ministry of Human Resources and Social Security. Ministry of Human Resources and Social Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Pension file",
+          "description": "Pension file is filed with Ministry of Human Resources and Social Security. Ministry of Human Resources and Social Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Human Resources and Social Security. Ministry of Human Resources and Social Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Social insurance record file, so Ministry of Human Resources and Social Security sends the applicant back.",
+        "Pension file slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Labour complaint was issued without the stamp Ministry of Human Resources and Social Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Human Resources and Social Security will not open a Social insurance record file from a phone photo alone.",
+        "Keep the stamped receipt for Pension file with the resident identity card until Ministry of Human Resources and Social Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social insurance record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Social insurance record",
+              "body": "Ministry of Human Resources and Social Security is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Social insurance record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Social insurance record receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-natural-resources",
+      "name": "Ministry of Natural Resources",
+      "description": "Ministry of Natural Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Mountain",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Land-use permit",
+          "description": "Land-use permit is filed with Ministry of Natural Resources. Ministry of Natural Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Mineral title query",
+          "description": "Mineral title query is filed with Ministry of Natural Resources. Ministry of Natural Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Survey extract",
+          "description": "Survey extract is filed with Ministry of Natural Resources. Ministry of Natural Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Land-use permit file, so Ministry of Natural Resources sends the applicant back.",
+        "Mineral title query slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Survey extract was issued without the stamp Ministry of Natural Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Natural Resources will not open a Land-use permit file from a phone photo alone.",
+        "Keep the stamped receipt for Mineral title query with the resident identity card until Ministry of Natural Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Land-use permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Land-use permit",
+              "body": "Ministry of Natural Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Land-use permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Land-use permit receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-ecology-and-environment",
+      "name": "Ministry of Ecology and Environment",
+      "description": "Ministry of Ecology and Environment is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Leaf",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "EIA approval",
+          "description": "EIA approval is filed with Ministry of Ecology and Environment. Ministry of Ecology and Environment is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Pollution complaint",
+          "description": "Pollution complaint is filed with Ministry of Ecology and Environment. Ministry of Ecology and Environment is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Emission permit",
+          "description": "Emission permit is filed with Ministry of Ecology and Environment. Ministry of Ecology and Environment is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the EIA approval file, so Ministry of Ecology and Environment sends the applicant back.",
+        "Pollution complaint slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Emission permit was issued without the stamp Ministry of Ecology and Environment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Ecology and Environment will not open a EIA approval file from a phone photo alone.",
+        "Keep the stamped receipt for Pollution complaint with the resident identity card until Ministry of Ecology and Environment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File EIA approval",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for EIA approval",
+              "body": "Ministry of Ecology and Environment is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the EIA approval form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the EIA approval receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-housing-and-urban-rural-development",
+      "name": "Ministry of Housing and Urban-Rural Development",
+      "description": "Ministry of Housing and Urban-Rural Development is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Home",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Housing provident fund pointer",
+          "description": "Housing provident fund pointer is filed with Ministry of Housing and Urban-Rural Development. Ministry of Housing and Urban-Rural Development is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Construction permit",
+          "description": "Construction permit is filed with Ministry of Housing and Urban-Rural Development. Ministry of Housing and Urban-Rural Development is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Urban plan extract",
+          "description": "Urban plan extract is filed with Ministry of Housing and Urban-Rural Development. Ministry of Housing and Urban-Rural Development is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Housing provident fund pointer file, so Ministry of Housing and Urban-Rural Development sends the applicant back.",
+        "Construction permit slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Urban plan extract was issued without the stamp Ministry of Housing and Urban-Rural Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Housing and Urban-Rural Development will not open a Housing provident fund pointer file from a phone photo alone.",
+        "Keep the stamped receipt for Construction permit with the resident identity card until Ministry of Housing and Urban-Rural Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing provident fund pointer",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Housing provident fund pointer",
+              "body": "Ministry of Housing and Urban-Rural Development is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Housing provident fund pointer form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Housing provident fund pointer receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport",
+      "name": "Ministry of Transport",
+      "description": "Ministry of Transport is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Train",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Ministry of Transport. Ministry of Transport is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Transport permit",
+          "description": "Transport permit is filed with Ministry of Transport. Ministry of Transport is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Railway complaint",
+          "description": "Railway complaint is filed with Ministry of Transport. Ministry of Transport is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Driving licence file, so Ministry of Transport sends the applicant back.",
+        "Transport permit slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Railway complaint was issued without the stamp Ministry of Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Transport will not open a Driving licence file from a phone photo alone.",
+        "Keep the stamped receipt for Transport permit with the resident identity card until Ministry of Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Driving licence",
+              "body": "Ministry of Transport is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Driving licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Driving licence receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-water-resources",
+      "name": "Ministry of Water Resources",
+      "description": "Ministry of Water Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Anchor",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Water permit",
+          "description": "Water permit is filed with Ministry of Water Resources. Ministry of Water Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Flood report",
+          "description": "Flood report is filed with Ministry of Water Resources. Ministry of Water Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Irrigation scheme query",
+          "description": "Irrigation scheme query is filed with Ministry of Water Resources. Ministry of Water Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Water permit file, so Ministry of Water Resources sends the applicant back.",
+        "Flood report slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Irrigation scheme query was issued without the stamp Ministry of Water Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Water Resources will not open a Water permit file from a phone photo alone.",
+        "Keep the stamped receipt for Flood report with the resident identity card until Ministry of Water Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Water permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Water permit",
+              "body": "Ministry of Water Resources is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Water permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Water permit receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-rural-affairs",
+      "name": "Ministry of Agriculture and Rural Affairs",
+      "description": "Ministry of Agriculture and Rural Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Wheat",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is filed with Ministry of Agriculture and Rural Affairs. Ministry of Agriculture and Rural Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Seed certificate",
+          "description": "Seed certificate is filed with Ministry of Agriculture and Rural Affairs. Ministry of Agriculture and Rural Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Rural land contract",
+          "description": "Rural land contract is filed with Ministry of Agriculture and Rural Affairs. Ministry of Agriculture and Rural Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Farmer registration file, so Ministry of Agriculture and Rural Affairs sends the applicant back.",
+        "Seed certificate slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rural land contract was issued without the stamp Ministry of Agriculture and Rural Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Agriculture and Rural Affairs will not open a Farmer registration file from a phone photo alone.",
+        "Keep the stamped receipt for Seed certificate with the resident identity card until Ministry of Agriculture and Rural Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer registration",
+              "body": "Ministry of Agriculture and Rural Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Farmer registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer registration receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-commerce",
+      "name": "Ministry of Commerce",
+      "description": "Ministry of Commerce is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Briefcase",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Business licence pointer",
+          "description": "Business licence pointer is filed with Ministry of Commerce. Ministry of Commerce is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Foreign-trade filing",
+          "description": "Foreign-trade filing is filed with Ministry of Commerce. Ministry of Commerce is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Market complaint",
+          "description": "Market complaint is filed with Ministry of Commerce. Ministry of Commerce is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Business licence pointer file, so Ministry of Commerce sends the applicant back.",
+        "Foreign-trade filing slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Market complaint was issued without the stamp Ministry of Commerce requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Commerce will not open a Business licence pointer file from a phone photo alone.",
+        "Keep the stamped receipt for Foreign-trade filing with the resident identity card until Ministry of Commerce marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business licence pointer",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Business licence pointer",
+              "body": "Ministry of Commerce is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Business licence pointer form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Business licence pointer receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture-and-tourism",
+      "name": "Ministry of Culture and Tourism",
+      "description": "Ministry of Culture and Tourism is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Heritage permit",
+          "description": "Heritage permit is filed with Ministry of Culture and Tourism. Ministry of Culture and Tourism is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Travel-agency licence",
+          "description": "Travel-agency licence is filed with Ministry of Culture and Tourism. Ministry of Culture and Tourism is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Cultural event clearance",
+          "description": "Cultural event clearance is filed with Ministry of Culture and Tourism. Ministry of Culture and Tourism is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Heritage permit file, so Ministry of Culture and Tourism sends the applicant back.",
+        "Travel-agency licence slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cultural event clearance was issued without the stamp Ministry of Culture and Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Culture and Tourism will not open a Heritage permit file from a phone photo alone.",
+        "Keep the stamped receipt for Travel-agency licence with the resident identity card until Ministry of Culture and Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Heritage permit",
+              "body": "Ministry of Culture and Tourism is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Heritage permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Heritage permit receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-veterans-affairs",
+      "name": "Ministry of Veterans Affairs",
+      "description": "Ministry of Veterans Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "HandHeart",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Veteran benefit file",
+          "description": "Veteran benefit file is filed with Ministry of Veterans Affairs. Ministry of Veterans Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Preferential-treatment card",
+          "description": "Preferential-treatment card is filed with Ministry of Veterans Affairs. Ministry of Veterans Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Cemetery query",
+          "description": "Cemetery query is filed with Ministry of Veterans Affairs. Ministry of Veterans Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Veteran benefit file file, so Ministry of Veterans Affairs sends the applicant back.",
+        "Preferential-treatment card slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cemetery query was issued without the stamp Ministry of Veterans Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Veterans Affairs will not open a Veteran benefit file file from a phone photo alone.",
+        "Keep the stamped receipt for Preferential-treatment card with the resident identity card until Ministry of Veterans Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Veteran benefit file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Veteran benefit file",
+              "body": "Ministry of Veterans Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Veteran benefit file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Veteran benefit file receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-emergency-management",
+      "name": "Ministry of Emergency Management",
+      "description": "Ministry of Emergency Management is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Disaster relief file",
+          "description": "Disaster relief file is filed with Ministry of Emergency Management. Ministry of Emergency Management is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Work-safety licence",
+          "description": "Work-safety licence is filed with Ministry of Emergency Management. Ministry of Emergency Management is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Rescue report",
+          "description": "Rescue report is filed with Ministry of Emergency Management. Ministry of Emergency Management is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Disaster relief file file, so Ministry of Emergency Management sends the applicant back.",
+        "Work-safety licence slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rescue report was issued without the stamp Ministry of Emergency Management requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Emergency Management will not open a Disaster relief file file from a phone photo alone.",
+        "Keep the stamped receipt for Work-safety licence with the resident identity card until Ministry of Emergency Management marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Disaster relief file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Disaster relief file",
+              "body": "Ministry of Emergency Management is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Disaster relief file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Disaster relief file receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-civil-affairs",
+      "name": "Ministry of Civil Affairs",
+      "description": "Ministry of Civil Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Marriage registration",
+          "description": "Marriage registration is filed with Ministry of Civil Affairs. Ministry of Civil Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Social assistance file",
+          "description": "Social assistance file is filed with Ministry of Civil Affairs. Ministry of Civil Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Social organisation registration",
+          "description": "Social organisation registration is filed with Ministry of Civil Affairs. Ministry of Civil Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Marriage registration file, so Ministry of Civil Affairs sends the applicant back.",
+        "Social assistance file slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Social organisation registration was issued without the stamp Ministry of Civil Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. Ministry of Civil Affairs will not open a Marriage registration file from a phone photo alone.",
+        "Keep the stamped receipt for Social assistance file with the resident identity card until Ministry of Civil Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Marriage registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Marriage registration",
+              "body": "Ministry of Civil Affairs is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Marriage registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Marriage registration receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "national-development-and-reform-commission",
+      "name": "National Development and Reform Commission",
+      "description": "National Development and Reform Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Project approval query",
+          "description": "Project approval query is filed with National Development and Reform Commission. National Development and Reform Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Price complaint",
+          "description": "Price complaint is filed with National Development and Reform Commission. National Development and Reform Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Planning extract",
+          "description": "Planning extract is filed with National Development and Reform Commission. National Development and Reform Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Project approval query file, so National Development and Reform Commission sends the applicant back.",
+        "Price complaint slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Planning extract was issued without the stamp National Development and Reform Commission requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. National Development and Reform Commission will not open a Project approval query file from a phone photo alone.",
+        "Keep the stamped receipt for Price complaint with the resident identity card until National Development and Reform Commission marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Project approval query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Project approval query",
+              "body": "National Development and Reform Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Project approval query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Project approval query receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "national-ethnic-affairs-commission",
+      "name": "National Ethnic Affairs Commission",
+      "description": "National Ethnic Affairs Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Ethnic-affairs certificate",
+          "description": "Ethnic-affairs certificate is filed with National Ethnic Affairs Commission. National Ethnic Affairs Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Autonomy-area query",
+          "description": "Autonomy-area query is filed with National Ethnic Affairs Commission. National Ethnic Affairs Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Language programme note",
+          "description": "Language programme note is filed with National Ethnic Affairs Commission. National Ethnic Affairs Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Ethnic-affairs certificate file, so National Ethnic Affairs Commission sends the applicant back.",
+        "Autonomy-area query slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Language programme note was issued without the stamp National Ethnic Affairs Commission requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. National Ethnic Affairs Commission will not open a Ethnic-affairs certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Autonomy-area query with the resident identity card until National Ethnic Affairs Commission marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ethnic-affairs certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Ethnic-affairs certificate",
+              "body": "National Ethnic Affairs Commission is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Ethnic-affairs certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Ethnic-affairs certificate receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "national-audit-office",
+      "name": "National Audit Office",
+      "description": "National Audit Office is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Audit report request",
+          "description": "Audit report request is filed with National Audit Office. National Audit Office is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Fiscal-audit extract",
+          "description": "Fiscal-audit extract is filed with National Audit Office. National Audit Office is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        },
+        {
+          "name": "Complaint of public funds",
+          "description": "Complaint of public funds is filed with National Audit Office. National Audit Office is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission."
+        }
+      ],
+      "commonIssues": [
+        "The resident identity card spelling does not match the Audit report request file, so National Audit Office sends the applicant back.",
+        "Fiscal-audit extract slots in Beijing fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Complaint of public funds was issued without the stamp National Audit Office requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original resident identity card. National Audit Office will not open a Audit report request file from a phone photo alone.",
+        "Keep the stamped receipt for Fiscal-audit extract with the resident identity card until National Audit Office marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Audit report request",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Audit report request",
+              "body": "National Audit Office is a desk in the State Council under Premier Li Qiang. The resident identity card is the number on the file. The old Ministry of Health was replaced by the National Health Commission. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the resident identity card to the form",
+              "body": "The name and number on the resident identity card must match the Audit report request form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Audit report request receipt before you leave Beijing. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
